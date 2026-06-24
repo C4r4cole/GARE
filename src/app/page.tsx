@@ -1,8 +1,19 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Approach from "@/components/Approach";
+import FeaturedProjects from "@/components/FeaturedProjects";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
+
 export default function Home() {
   return (
-    <main>
-      <h1>GARE Architecture</h1>
-      <p>Site en cours de développement.</p>
-    </main>
+    <>
+      <Navbar />
+      <Hero />
+      <Approach />
+      <FeaturedProjects />
+      <Contact />
+	  <Footer />
+    </>
   );
 }
